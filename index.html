@@ -222,19 +222,23 @@ function psProgHtml(emp){
 const PROG_SEMANAL_SEMANAS=[
   {
     semanaLabel:'Semana 23 a 28/11/2026',
-    atualizadoAte:'24/11/2026',
-    fonte:'Fonte: Planilha de Inspeção Diária de 25/11/2026 (quantitativos por dia e empresa, sem lista de IDs), Pacotes 1 a 3. Semana em andamento: registros até 24/11. A planilha não traz a EMPA.',
+    atualizadoAte:'28/11/2026',
+    fonte:'Fonte: Planilha de Inspeção Diária de 01/12/2026 (quantitativos por dia e empresa, sem lista de IDs), Pacotes 1 a 3; registros de 23 a 26/11 (sem reinspeção registrada em 27 e 28/11 nos Pacotes 1 a 3). A planilha não traz a EMPA.',
     empresas:{
       'EMPA':{caminhadas:[],abertos:[]},
       'ÁPIA':{caminhadas:[
-          {data:'24/11',dia:'ter',frente:'Reinspeção Pacote 03',inspecionadas:13,atendidas:11,naoAtendidas:2,aguardando:0,obs:'Quantitativo da Planilha de inspeção de 25/11/2026 (sem lista de IDs).'}
+          {data:'24/11',dia:'ter',frente:'Reinspeção Pacote 03',inspecionadas:13,atendidas:11,naoAtendidas:2,aguardando:0,obs:'Quantitativo da Planilha de inspeção de 25/11/2026 (sem lista de IDs).'},
+          {data:'26/11',dia:'qui',frente:'Reinspeção Pacote 03',inspecionadas:27,atendidas:20,naoAtendidas:7,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 01/12/2026 (sem lista de IDs).'}
         ],abertos:[]},
       'ATERPA':{caminhadas:[
           {data:'23/11',dia:'seg',frente:'Reinspeção de pendências',inspecionadas:6,atendidas:1,naoAtendidas:5,aguardando:0,obs:'Quantitativo da Planilha de inspeção de 25/11/2026 (sem lista de IDs).'}
         ],abertos:[]},
       'CIVIL MASTER':{caminhadas:[],abertos:[]},
       'SOMAFEL/CMC':{caminhadas:[
-          {data:'23/11',dia:'seg',frente:'Reinspeção de pendências',inspecionadas:17,atendidas:15,naoAtendidas:2,aguardando:0,obs:'Quantitativo da Planilha de inspeção de 25/11/2026 (sem lista de IDs).'}
+          {data:'23/11',dia:'seg',frente:'Reinspeção de pendências',inspecionadas:17,atendidas:15,naoAtendidas:2,aguardando:0,obs:'Quantitativo da Planilha de inspeção de 25/11/2026 (sem lista de IDs).'},
+          {data:'24/11',dia:'ter',frente:'Reinspeção de pendências',inspecionadas:16,atendidas:15,naoAtendidas:1,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 01/12/2026 (sem lista de IDs). A planilha registra 19 solicitadas, mas só 16 com resultado (15 atendidas e 1 não atendida); entram as 16.'},
+          {data:'25/11',dia:'qua',frente:'Reinspeção de pendências',inspecionadas:12,atendidas:11,naoAtendidas:1,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 01/12/2026 (sem lista de IDs).'},
+          {data:'26/11',dia:'qui',frente:'Reinspeção de pendências',inspecionadas:12,atendidas:7,naoAtendidas:5,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 01/12/2026 (sem lista de IDs).'}
         ],abertos:[]},
       'GSA':{caminhadas:[],abertos:[]},
       'DR':{caminhadas:[
