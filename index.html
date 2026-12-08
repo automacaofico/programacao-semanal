@@ -222,8 +222,8 @@ function psProgHtml(emp){
 const PROG_SEMANAL_SEMANAS=[
   {
     semanaLabel:'Semana 30/11 a 05/12/2026',
-    atualizadoAte:'03/12/2026',
-    fonte:'Fonte: Planilha de Inspeção Diária de 04/12/2026 (quantitativos por dia e empresa, sem lista de IDs), Pacotes 1 a 3. Semana em andamento: registros até 03/12; a reinspeção da ÁPIA de 03/12 (8 solicitadas) ainda não tem resultado e não entra. A planilha não traz a EMPA.',
+    atualizadoAte:'04/12/2026',
+    fonte:'Fonte: Planilhas de Inspeção Diária de 04/12 e 08/12/2026 (quantitativos por dia e empresa, sem lista de IDs), Pacotes 1 a 3; registros até 04/12 (sem reinspeção registrada em 05/12 nos Pacotes 1 a 3). Só entra o que tem resultado: a reinspeção da ÁPIA de 03/12 (8 solicitadas) segue sem resultado e 1 das 13 da GSA de 04/12 também. A planilha não traz a EMPA.',
     empresas:{
       'EMPA':{caminhadas:[],abertos:[]},
       'ÁPIA':{caminhadas:[
@@ -232,9 +232,15 @@ const PROG_SEMANAL_SEMANAS=[
       'ATERPA':{caminhadas:[],abertos:[]},
       'CIVIL MASTER':{caminhadas:[],abertos:[]},
       'SOMAFEL/CMC':{caminhadas:[
-          {data:'30/11',dia:'seg',frente:'Reinspeção de pendências',inspecionadas:5,atendidas:5,naoAtendidas:0,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 04/12/2026 (sem lista de IDs).'}
+          {data:'30/11',dia:'seg',frente:'Reinspeção de pendências',inspecionadas:5,atendidas:5,naoAtendidas:0,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 04/12/2026 (sem lista de IDs).'},
+          {data:'01/12',dia:'ter',frente:'Reinspeção de pendências',inspecionadas:11,atendidas:8,naoAtendidas:3,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 08/12/2026 (sem lista de IDs).'},
+          {data:'02/12',dia:'qua',frente:'Reinspeção de pendências',inspecionadas:9,atendidas:5,naoAtendidas:4,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 08/12/2026 (sem lista de IDs).'},
+          {data:'04/12',dia:'sex',frente:'Reinspeção de pendências',inspecionadas:4,atendidas:4,naoAtendidas:0,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 08/12/2026 (sem lista de IDs).'}
         ],abertos:[]},
-      'GSA':{caminhadas:[],abertos:[]},
+      'GSA':{caminhadas:[
+          {data:'03/12',dia:'qui',frente:'Reinspeção de pendências',inspecionadas:2,atendidas:2,naoAtendidas:0,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 08/12/2026 (sem lista de IDs).'},
+          {data:'04/12',dia:'sex',frente:'Reinspeção de pendências',inspecionadas:12,atendidas:7,naoAtendidas:5,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 08/12/2026 (sem lista de IDs): 13 solicitadas, 12 com resultado; 1 ainda sem resultado.'}
+        ],abertos:[]},
       'DR':{caminhadas:[],abertos:[]}
     }
   },
