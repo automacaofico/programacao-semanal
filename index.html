@@ -221,6 +221,24 @@ function psProgHtml(emp){
 }
 const PROG_SEMANAL_SEMANAS=[
   {
+    semanaLabel:'Semana 07 a 12/12/2026',
+    atualizadoAte:'10/12/2026',
+    fonte:'Fonte: Planilha de Inspeção Diária de 14/12/2026 (quantitativos por dia e empresa, sem lista de IDs), Pacotes 1 a 3; a planilha traz registros até 10/12 e, nos Pacotes 1 a 3, só houve reinspeção em 07/12 (ÁPIA e SOMAFEL/CMC). A reinspeção da ÁPIA de 03/12 (8 solicitadas) e 1 das 13 da GSA de 04/12 seguem sem resultado. A planilha não traz a EMPA.',
+    empresas:{
+      'EMPA':{caminhadas:[],abertos:[]},
+      'ÁPIA':{caminhadas:[
+          {data:'07/12',dia:'seg',frente:'Reinspeção Pacote 03',inspecionadas:3,atendidas:3,naoAtendidas:0,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 14/12/2026 (sem lista de IDs).'}
+        ],abertos:[]},
+      'ATERPA':{caminhadas:[],abertos:[]},
+      'CIVIL MASTER':{caminhadas:[],abertos:[]},
+      'SOMAFEL/CMC':{caminhadas:[
+          {data:'07/12',dia:'seg',frente:'Reinspeção de pendências',inspecionadas:21,atendidas:17,naoAtendidas:4,aguardando:0,obs:'Quantitativo da Planilha de Inspeção Diária de 14/12/2026 (sem lista de IDs).'}
+        ],abertos:[]},
+      'GSA':{caminhadas:[],abertos:[]},
+      'DR':{caminhadas:[],abertos:[]}
+    }
+  },
+  {
     semanaLabel:'Semana 30/11 a 05/12/2026',
     atualizadoAte:'04/12/2026',
     fonte:'Fonte: Planilhas de Inspeção Diária de 04/12 e 08/12/2026 (quantitativos por dia e empresa, sem lista de IDs), Pacotes 1 a 3; registros até 04/12 (sem reinspeção registrada em 05/12 nos Pacotes 1 a 3). Só entra o que tem resultado: a reinspeção da ÁPIA de 03/12 (8 solicitadas) segue sem resultado e 1 das 13 da GSA de 04/12 também. A planilha não traz a EMPA.',
